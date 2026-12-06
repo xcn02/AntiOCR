@@ -119,11 +119,4 @@ Comparer les transcriptions avant/après sur des documents non confidentiels rep
 
 Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR modernes, les modèles multimodaux ou la retranscription manuelle. Le brouillage peut dégrader l'accessibilité et la qualité d'impression. Ne remplace pas le chiffrement ni le contrôle d'accès. Depuis V0.4, restrictions PDF facultatives avec mot de passe propriétaire ; pas de mot de passe d’ouverture.
 
-## Feuille de route
-
-- V0.2 : cinq filtres supplémentaires implémentés ; validation à effectuer.
-- V0.3 : banc d’essai comparatif implémenté ; optimisation automatique à venir.
-- V0.4 : filigrane et restrictions PDF implémentés ; validation à effectuer.
-- V0.5 : traitement multifichier et dépendances locales pour le hors-ligne.
-
-Les évolutions sont proposées, non implémentées.
+.
