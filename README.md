@@ -95,6 +95,10 @@ Version publiée dans index.html ; tests navigateur et Adobe encore à effectuer
 - Restrictions de copie et de modification via les permissions PDF de jsPDF, avec mot de passe propriétaire et impression autorisée.
 - Ces restrictions ne constituent pas une protection contre l’OCR. Le filigrane n’est pas encore inclus dans l’aperçu ni le benchmark. Compatibilité des permissions à tester dans Acrobat.
 
+## V0.5.1 — Filigrane et validation de l’export
+
+Filigrane répété ou centré, texte, couleur, taille, angle, espacement et opacité réglables, aperçu et export multipage. Le benchmark isole les filtres sans filigrane et ajoute un test du filigrane seul si activé. L’export réouvre le PDF généré avec PDF.js, contrôle le nombre de pages, la lecture des opérateurs et l’absence de texte extractible avant téléchargement. Un lien de secours et un statut d’export sont disponibles. Validation en navigateur et compatibilité Acrobat encore à confirmer ; le traitement multifichier et le hors-ligne restent à développer.
+
 ## Architecture
 
 HTML, CSS et JavaScript natifs, PDF.js pour la rasterisation, Canvas pour les traitements, jsPDF pour l'export et Tesseract.js pour le test OCR. Aucun backend nécessaire. Les bibliothèques et modèles sont chargés depuis des CDN ; le code applicatif ne transmet pas les documents à un serveur. Le fonctionnement hors ligne complet n'est pas encore prévu.
