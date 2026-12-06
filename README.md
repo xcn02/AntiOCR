@@ -88,6 +88,13 @@ Version publiée dans index.html ; tests navigateur et Adobe encore à effectuer
 - Application des paramètres de chaque résultat et interruption entre deux tests.
 - Pas encore de recherche automatique exhaustive ni de mesure de lisibilité humaine.
 
+## Nouveautés V0.4
+
+- Mention des formats acceptés en petits caractères directement sous le bouton d’importation.
+- Filigrane facultatif intégré aux pixels lors de l’export, texte et opacité réglables.
+- Restrictions de copie et de modification via les permissions PDF de jsPDF, avec mot de passe propriétaire et impression autorisée.
+- Ces restrictions ne constituent pas une protection contre l’OCR. Le filigrane n’est pas encore inclus dans l’aperçu ni le benchmark. Compatibilité des permissions à tester dans Acrobat.
+
 ## Architecture
 
 HTML, CSS et JavaScript natifs, PDF.js pour la rasterisation, Canvas pour les traitements, jsPDF pour l'export et Tesseract.js pour le test OCR. Aucun backend nécessaire. Les bibliothèques et modèles sont chargés depuis des CDN ; le code applicatif ne transmet pas les documents à un serveur. Le fonctionnement hors ligne complet n'est pas encore prévu.
@@ -102,13 +109,13 @@ Comparer les transcriptions avant/après sur des documents non confidentiels rep
 
 ## Limites
 
-Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR modernes, les modèles multimodaux ou la retranscription manuelle. Le brouillage peut dégrader l'accessibilité et la qualité d'impression. Ne remplace pas le chiffrement ni le contrôle d'accès. Pas de protection PDF par mot de passe intégrée.
+Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR modernes, les modèles multimodaux ou la retranscription manuelle. Le brouillage peut dégrader l'accessibilité et la qualité d'impression. Ne remplace pas le chiffrement ni le contrôle d'accès. Depuis V0.4, restrictions PDF facultatives avec mot de passe propriétaire ; pas de mot de passe d’ouverture.
 
 ## Feuille de route
 
 - V0.2 : cinq filtres supplémentaires implémentés ; validation à effectuer.
 - V0.3 : banc d’essai comparatif implémenté ; optimisation automatique à venir.
-- V0.4 : filigrane et restrictions PDF complémentaires.
+- V0.4 : filigrane et restrictions PDF implémentés ; validation à effectuer.
 - V0.5 : traitement multifichier et dépendances locales pour le hors-ligne.
 
 Les évolutions sont proposées, non implémentées.
