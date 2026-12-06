@@ -1,4 +1,8 @@
-# Anti-OCR Studio — V0.1
+# Anti-OCR Studio
+
+**[▶ Ouvrir l’application Anti-OCR Studio](https://xcn02.github.io/AntiOCR/)**
+
+> Le lien nécessite l’activation de GitHub Pages et la publication du fichier index.html.
 
 Application web expérimentale destinée à limiter la récupération automatique du texte de documents PDF et images par les OCR conventionnels (Adobe Acrobat, Tesseract et services en ligne), tout en préservant leur lisibilité humaine.
 
