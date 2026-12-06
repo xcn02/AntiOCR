@@ -80,6 +80,14 @@ Cinq filtres supplémentaires : trame quadrillée, érosion des traits sombres, 
 
 Version publiée dans index.html ; tests navigateur et Adobe encore à effectuer.
 
+## Nouveautés V0.3
+
+- Formats acceptés affichés sous l’import : PDF, PNG, JPEG.
+- Banc d’essai sur la page courante : neuf filtres isolés, trois profils et réglages actuels.
+- Comparaison Tesseract avec une référence OCR originale, limitée à 6000 caractères normalisés.
+- Application des paramètres de chaque résultat et interruption entre deux tests.
+- Pas encore de recherche automatique exhaustive ni de mesure de lisibilité humaine.
+
 ## Architecture
 
 HTML, CSS et JavaScript natifs, PDF.js pour la rasterisation, Canvas pour les traitements, jsPDF pour l'export et Tesseract.js pour le test OCR. Aucun backend nécessaire. Les bibliothèques et modèles sont chargés depuis des CDN ; le code applicatif ne transmet pas les documents à un serveur. Le fonctionnement hors ligne complet n'est pas encore prévu.
@@ -99,7 +107,7 @@ Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR moder
 ## Feuille de route
 
 - V0.2 : cinq filtres supplémentaires implémentés ; validation à effectuer.
-- V0.3 : optimisation automatique et benchmarks.
+- V0.3 : banc d’essai comparatif implémenté ; optimisation automatique à venir.
 - V0.4 : filigrane et restrictions PDF complémentaires.
 - V0.5 : traitement multifichier et dépendances locales pour le hors-ligne.
 
