@@ -65,6 +65,12 @@ Tester chaque traitement isolément avant de les combiner. Conserver un original
 
 Ces références issues de la recherche initiale restent à vérifier et à comparer expérimentalement.
 
+### Approche complémentaire : Sans AI
+
+[Sans AI (RMIT University)](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai) propose une approche typographique visant à rendre l’extraction directe du texte difficile en modifiant la correspondance entre caractères encodés et glyphes affichés. Le texte conserve son apparence et sa netteté, mais le copier-coller ou l’extraction automatique peuvent produire des caractères incohérents.
+
+Contrairement à Anti-OCR Studio, cette approche ne cherche pas à perturber la reconnaissance optique des caractères : un OCR appliqué au rendu visuel peut toujours reconstituer le texte. Anti-OCR Studio privilégie la rasterisation et les perturbations graphiques. Les deux approches répondent donc à des besoins différents. Sans AI est cité à titre de référence complémentaire, sans intégration prévue à ce stade.
+
 ## Fonctionnalités V0.1
 
 - Import PDF multipage, PNG et JPEG.
@@ -117,6 +123,6 @@ Comparer les transcriptions avant/après sur des documents non confidentiels rep
 
 ## Limites
 
-Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR modernes, les modèles multimodaux ou la retranscription manuelle. Le brouillage peut dégrader l'accessibilité et la qualité d'impression. Ne remplace pas le chiffrement ni le contrôle d'accès. Depuis V0.4, restrictions PDF facultatives avec mot de passe propriétaire ; pas de mot de passe d’ouverture.
+Un premier essai utilisateur sous Adobe Acrobat XI indique une gêne notable de l’OCR. Ce résultat qualitatif ne constitue pas un benchmark reproductible ni une validation générale. Aucune garantie contre les OCR modernes, les modèles multimodaux ou la retranscription manuelle. Le brouillage peut dégrader l'accessibilité et la qualité d'impression. Ne remplace pas le chiffrement ni le contrôle d'accès. Depuis V0.4, restrictions PDF facultatives avec mot de passe propriétaire ; pas de mot de passe d’ouverture.
 
 .
