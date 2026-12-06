@@ -19,6 +19,36 @@ Application web expérimentale destinée à limiter la récupération automatiqu
 
 Ces appréciations sont des hypothèses de travail, non des résultats de benchmark. Une restriction de copie ne bloque pas la reconnaissance optique d'une page affichée.
 
+## Principes techniques et méthodes à expérimenter
+
+Un OCR analyse une image, identifie les zones de texte, puis reconnaît les caractères et reconstitue les mots. Les moteurs peuvent corriger certains défauts avant reconnaissance. La [documentation technique de Tesseract](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html) décrit notamment le redimensionnement, le seuillage adaptatif, le nettoyage et la correction de l'inclinaison.
+
+| Méthode | Principe | Limite principale |
+|---|---|---|
+| Rasterisation | Remplacer le contenu vectoriel et textuel par une image | Un OCR peut recréer une couche texte |
+| Bruit | Introduire des variations de luminosité ou de couleur | Les filtres de nettoyage peuvent les supprimer |
+| Déformation locale | Modifier légèrement la géométrie des glyphes | Risque de gêner la lecture humaine |
+| Microcoupures | Interrompre certains traits des lettres | Les opérations morphologiques peuvent restaurer les traits |
+| Motifs parasites | Ajouter des lignes, trames ou textures | Le seuillage et la séparation du fond peuvent les éliminer |
+| Décalage des caractères | Modifier leur alignement relatif | Les moteurs tolèrent certaines irrégularités |
+| Érosion et dilatation | Modifier l'épaisseur des traits | Peut rendre les petits caractères illisibles |
+| Résolution et compression | Réduire les détails disponibles | Peut dégrader les plans, chiffres et annotations |
+| Typographie anti-OCR | Utiliser des glyphes inhabituels | Nécessite généralement de modifier le document source |
+| Perturbations adversariales | Optimiser une perturbation pour un modèle donné | Transfert incertain vers d'autres moteurs |
+
+### Stratégie de développement
+
+Tester chaque traitement isolément avant de les combiner. Conserver un original intact, des paramètres reproductibles et une résolution de sortie indépendante du zoom. Comparer les documents à taille réelle et à l'impression. Les plans, tableaux, signatures et petits caractères doivent faire l'objet de tests distincts.
+
+### Mesures
+
+- CER : distance d'édition entre transcription et référence, divisée par le nombre de caractères de référence.
+- WER : même principe au niveau des mots.
+- Lisibilité humaine : contrôle des chiffres, accents et informations techniques.
+- Robustesse : répéter après nettoyage, redimensionnement et compression du document.
+- Comparer plusieurs moteurs : une baisse de performance de Tesseract ne prouve pas une baisse équivalente chez Adobe.
+
+
 ## Outils existants et pistes de recherche
 
 - [NyankoTools](https://nyankotools.com/en/tools/ocr-protect-image/) : outil de brouillage d'images.
