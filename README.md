@@ -74,6 +74,12 @@ Ces références issues de la recherche initiale restent à vérifier et à comp
 - Export PDF image sans couche textuelle.
 - Comparaison OCR de la page courante avec Tesseract, en français ou anglais.
 
+## Nouveautés V0.2
+
+Cinq filtres supplémentaires : trame quadrillée, érosion des traits sombres, dilatation des traits sombres, déformation verticale et artefacts JPEG. Chaque réglage est désactivable à zéro. Un bouton remet tous les filtres à zéro. Les profils ont été étendus et les fonctions V0.1 conservées. La compression JPEG simule des artefacts avant l'export PNG dans le PDF ; elle ne constitue pas un réglage direct du poids du fichier final.
+
+Version publiée dans index.html ; tests navigateur et Adobe encore à effectuer.
+
 ## Architecture
 
 HTML, CSS et JavaScript natifs, PDF.js pour la rasterisation, Canvas pour les traitements, jsPDF pour l'export et Tesseract.js pour le test OCR. Aucun backend nécessaire. Les bibliothèques et modèles sont chargés depuis des CDN ; le code applicatif ne transmet pas les documents à un serveur. Le fonctionnement hors ligne complet n'est pas encore prévu.
@@ -92,7 +98,7 @@ Prototype non validé contre Adobe Acrobat. Aucune garantie contre les OCR moder
 
 ## Feuille de route
 
-- V0.2 : améliorer les algorithmes et la lisibilité.
+- V0.2 : cinq filtres supplémentaires implémentés ; validation à effectuer.
 - V0.3 : optimisation automatique et benchmarks.
 - V0.4 : filigrane et restrictions PDF complémentaires.
 - V0.5 : traitement multifichier et dépendances locales pour le hors-ligne.
